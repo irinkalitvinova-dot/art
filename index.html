@@ -166,6 +166,13 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0}
 @media (max-width: 860px) { #sl .foot__in { grid-template-columns: 1fr; } }
 #sl .foot a{overflow-wrap:anywhere}
 #sl .foot__in,#sl .foot__bottom{max-width:calc(76rem - 2*var(--gut))}
+
+#sl .live{background:#0F6B5C;color:#EAF4F0}#sl .live .in{display:grid;grid-template-columns:1fr auto;gap:clamp(1.5rem,6vw,5rem);align-items:center}
+#sl .live h2{color:var(--saf)}#sl .live p{margin-top:.9rem;max-width:34rem;font-size:1.1rem;line-height:1.55}
+#sl .live .btn{margin-top:1.4rem}#sl .live figure{width:min(376px,46vh)}
+#sl .live video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;background:#0a4a3f;border:8px solid #0a3a32;box-shadow:0 22px 44px rgb(4 30 25/.4)}
+#sl .live figcaption{margin-top:.6rem;font-size:.95rem;text-align:center;color:#cfe5dd}
+@media(max-width:860px){#sl .live .in{grid-template-columns:1fr}#sl .live figure{width:min(100%,330px);margin-inline:auto}#sl .live .btn{width:100%}}
 </style>
 </head>
 <body>
@@ -211,6 +218,12 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0}
 <div><dt>Можно отметить день рождения?</dt><dd>Праздники, занятия для компании и подарочные сертификаты.</dd></div>
 <div><dt>Где вы находитесь и до скольких работаете?</dt><dd>Адрес, часы работы, карта и как найти вход.</dd></div>
 </dl></div></section>
+
+<section class="live" id="pomoshnik"><div class="in"><div><h2>Руки в глине, а клиенту ответили</h2>
+<p>К сайту можно добавить помощника в Telegram. Он расскажет о занятиях и ценах, ответит на голосовое и примет запись, пока вы ведёте мастер-класс.</p>
+<p>Включите ролик, он идёт 15 секунд и со звуком.</p>
+<a class="btn btn-s" href="https://t.me/svoimi_rukami_glina_bot" target="_blank" rel="noopener">Попробовать помощника</a></div>
+<figure><video controls playsinline preload="none" poster="assets/rolik-bot.jpg" src="assets/rolik-bot.mp4" aria-label="Ролик о помощнике для студии гончарного искусства"></video><figcaption>Видео и голос созданы с помощью ИИ</figcaption></figure></div></section>
 
 <section class="pr" id="ceny"><div class="in"><h2>Сколько стоит сайт для студии</h2>
 <div class="cols">
